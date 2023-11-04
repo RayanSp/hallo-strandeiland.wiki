@@ -27,7 +27,6 @@
 </section>
 ```
 
-![image](https://github.com/RayanSp/hallo-strandeiland/assets/112861069/24345d70-e2d9-46c7-85d5-bb8eab73321f)
 
 ```css
 	.persoon_section {
@@ -84,4 +83,5 @@
 	}
 ```
 
+![image](https://github.com/RayanSp/hallo-strandeiland/assets/112861069/24345d70-e2d9-46c7-85d5-bb8eab73321f)
 
