@@ -1,7 +1,3 @@
-* Reactie component
-* Overzichtspagina
-* Zoekbalk
-
 ## Personen component
 > 28-09-2023 · Rayan
 
